@@ -1,0 +1,1 @@
+Hello! Asadbekinha.github.io is personal page for full-stack develop!
